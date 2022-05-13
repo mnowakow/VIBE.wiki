@@ -105,17 +105,28 @@ Selecting Elements by mouse
 | Key Signature | X | | |
 | Harmony Annotation | | | X |
 
+
+
 `Strg + z`: undo last action
 
 `Strg + y`: redo last action
 
+`Esc`: Unselect all
+
 ### Behavior Basics
 
-* Notes/ Rests can not be inserted to overfill the bar. Trying to insert a note/ rest that should result in an overfilled bar, will cause no effect.
-* Overfilling state is not generally illegal. E.g. changing the time signature from 4/4 to 3/4 will not effect the contents of the following measures, so that the bars can be in an overfilled state.
+* Notes/ Rests can not be inserted to overfill the bar. 
+    * Trying to insert a note/ rest that should result in an overfilled bar, will cause no effect.
+* Overfilling state is not generally illegal. 
+    * E.g. changing the time signature from 4/4 to 3/4 will not effect the contents of the following measures, so that the bars can be in an overfilled state.
 * Empty measures will always be displayed with a measure rest.
 * Focused measures are always highlighted by a shadow.
 * Selected elements are filled red.
+* Notes and rests can be deleted (except measure rests)
+    * Deleted notes turn into rests of equal length. 
+    * Deleted rests are not replaced.
+* By default placing a note/ rest left from an existing note/ rest will shorten it by the amount of the new element and if necessary completely deleted. This is indicated by the switch `Replace` in mode dependent toolbars. Clicking it changes it to `Insert`, which allows the notes to be inserted without effecting the duration of the following.
+
  
 ### Mouse Input
 
@@ -125,17 +136,15 @@ The score can be changed entirely by mouse.
 
 Your mouse cursor is followed by a transparent gray circle ("Phantom") **representing the vertical position** of the note. 
 
-#### Behavior of neighboring elements
-
-By default placing a note/ rest left from an existing note/ rest will shorten it by the amount of the new element and if necessary completely deleted. This is indicated by the switch `Replace`. Clicking it changes it to `Insert`, which allows the notes to be inserted without effecting the duration of the following.
-
 #### Placing Notes/ Rests
 
 <img src="https://user-images.githubusercontent.com/23347162/168269785-11210e08-6c3f-4c6c-8e30-4a1c57881d6b.png" hight="200rem" width="auto" />
 
 Clicking will result in positioning the note relative to its neighboring notes/ rests. For example: Clicking according to the picture above will place the note at the first position, since the measure is technically empty:
  
-<img src="https://user-images.githubusercontent.com/23347162/168270238-bbd2d91e-04b1-489c-81f4-a65dff377931.png" height="200rem" width="auto" />
+<img src="https://user-images.githubusercontent.com/23347162/168270238-
+![Bildschirmfoto 2022-05-13 um 17 20 01](https://user-images.githubusercontent.com/23347162/168315196-de38cf4c-4582-4630-9ee9-a6aff5ab780f.png)
+bbd2d91e-04b1-489c-81f4-a65dff377931.png" height="200rem" width="auto" />
 
 #### Writing a chord
 
@@ -147,5 +156,36 @@ When the phantom note is close enough to the vertical position an existing note 
 Snapping can also occur with a rest. In this case the rest will be replaced with a note of equal length, if the rest switch is not activated (red square right). In the example below the click would change into a quarter note, despite having half note selected (red square left))
 
 <img src="https://user-images.githubusercontent.com/23347162/168290389-c3481f72-3bf8-47b1-94dc-214556eb81bd.png" height="200rem" width="auto" />
+
+
+
+
+### Keyboard Input
+
+<img src="https://user-images.githubusercontent.com/23347162/168315229-2e62fcd8-2da0-4e91-a3c4-9a51dce0a3a8.png" height="auto" width="auto" />
+
+The notes and rests in the score can be manipulated by keyboard actions. The position of the input will be displayed by a flashing cursor similar to text editors. The sequence of entered elements first stays red for further alterations.
+
+<img src="https://user-images.githubusercontent.com/23347162/168320830-3b35ad21-50a9-4c13-806a-24312795c737.png" height="200rem" width="auto"/>
+
+#### Key List & shortcuts (only in Keyboard Mode)
+* c,d,e,f,g,a,b: pitch names (also the german h is included)
+* backspace: delete element to the left, or highlighted chord
+* Arrow Keys: Navigate through the score
+
+
+#### Custom toolbar 
+
+* Chord switch:
+
+![Bildschirmfoto 2022-05-13 um 17 38 35](https://user-images.githubusercontent.com/23347162/168318615-371459c4-967e-4d6a-8375-4fd9d81ea460.png)
+
+The chord switch allows for entering chords. When selecting a note or a chord this option is displayed by a transparent gray rectangle over the element. This is also applicable with rests (except measure rests)
+
+* Register buttons:
+
+![Bildschirmfoto 2022-05-13 um 17 45 06](https://user-images.githubusercontent.com/23347162/168319741-0dfd681d-bfa8-43ac-a206-c04732a6ba86.png)
+
+Notes will be placed in the selected register.
 
 
