@@ -1,9 +1,9 @@
-# Basics
 Here you can find all basic interactions and concepts that will help you work with your score
 
 In general we try to use as few text as possible to make it as accessible as possible. For this any notation shown in the tool- and sidebar are based on the [Bravura music font.](https://github.com/steinbergmedia/bravura)
 
-## Starting VSE
+# Starting VSE
+
 ![Bildschirmfoto 2022-05-13 um 12 21 05](https://user-images.githubusercontent.com/23347162/168264252-6a5cfaa6-feb4-42e2-908d-28fdadb4293a.png)
 
 By default you will see:
@@ -20,7 +20,8 @@ By default you will see:
 
 The toolbar will be visible at any time.
 
-### Score Manipulator Buttons
+## Score Manipulator Buttons
+
 <img src="https://user-images.githubusercontent.com/23347162/168106191-2a66eda4-850e-4e33-b1cb-227c5cc06758.png" width="20%" height="20%"/>
 
 These Buttons are meant to expand or reduce the score quickly. 
@@ -28,7 +29,8 @@ These Buttons are meant to expand or reduce the score quickly.
 * The +/- buttons at the end of the system will add/ delete one measure at the end (for all staves).
 
 
-### Sidebar
+## Sidebar
+
 <img src="https://user-images.githubusercontent.com/23347162/168107337-ecfe87f1-395f-4766-9905-444b9021bc78.png" width="20%" height="20%"/>
 
 Clicking the menu button on the top left of the container will open the sidebar. Clicking it again will close it.
@@ -39,7 +41,8 @@ In the top half, more global score options are available such as
 
 Every Element can be dragged and dropped to their respective position (indicated by an orange marker).
 
-#### Keys
+### Keys
+
 ![Bildschirmfoto 2022-05-12 um 17 27 52](https://user-images.githubusercontent.com/23347162/168111889-9b29e2fa-48e2-4522-9f90-3d6b6bb34f86.png)
 
 
@@ -49,7 +52,8 @@ To change a key you have several options:
 2. Select a key by clicking on in the score and then selecting it from the list.
 3. CAUTION: Double clicking on a Key will change the global key for all staves.
 
-#### Clefs
+### Clefs
+
 ![Bildschirmfoto 2022-05-12 um 17 29 59](https://user-images.githubusercontent.com/23347162/168112305-f57a8934-c849-4756-97ba-788dedc9d9d2.png)
 
 Clefs are denoted as their respective symbols.
@@ -58,7 +62,8 @@ To change a clef you have several options:
 2. Select a clef by clicking on in the score and then selecting it from the list.
 
 
-#### Time Signatures
+### Time Signatures
+
 ![Bildschirmfoto 2022-05-12 um 17 30 48](https://user-images.githubusercontent.com/23347162/168112528-cfa73106-895e-4c41-8e34-9e0d69bfe02f.png)
 
 Time signatures have to be configured within the list: numerator/denominator.
@@ -68,12 +73,13 @@ To change a time signature you have several options:
 
 Changing a time signature always applies for all staves over and below the target.
 
-#### The lower half 
+### The lower half 
 This space is a list of [[annotations]]. 
 Clicking a list item will highlight the annotation in the score.  
 Double clicking list item make the item and the annotation modifiable.
 
-### Input Mode
+## Input Modes
+
 ![Bildschirmfoto 2022-05-13 um 12 16 57](https://user-images.githubusercontent.com/23347162/168263567-67bc1283-479a-4f0d-bf0b-b8e8cfb2bec2.png)
 
 Starting VSE there is no way to input a note. For this you first have choose from a mode which will allow you to interact with the score in different ways. Clicking on the button opens a drop down menu with this options
@@ -85,7 +91,8 @@ Clicking this button again will deselect all modes.
 
 Each mode will open with a second toolbar which contains options for the respective type of interaction.
 
-#### Global Interactions
+### Global Interactions
+
 These Interactions will work in any mode, also when no mode is selected.
 
 Selecting Elements by mouse
@@ -100,40 +107,44 @@ Selecting Elements by mouse
 
 `Strg + z`: undo last action
 
-`Strg + y: redo last action
+`Strg + y`: redo last action
 
-#### Behavior Basics
+### Behavior Basics
+
 * Notes/ Rests can not be inserted to overfill the bar. Trying to insert a note/ rest that should result in an overfilled bar, will cause no effect.
 * Overfilling state is not generally illegal. E.g. changing the time signature from 4/4 to 3/4 will not effect the contents of the following measures, so that the bars can be in an overfilled state.
 * Empty measures will always be displayed with a measure rest.
-* Focused mesures are always highlighted by a shadow.
-* Selected Elemets are filled red.
+* Focused measures are always highlighted by a shadow.
+* Selected elements are filled red.
  
-#### Mouse Input
+### Mouse Input
+
 <img src="https://user-images.githubusercontent.com/23347162/168268603-970259eb-0479-404b-a0fc-37cc574e650a.png" width="auto" />
 
 The score can be changed entirely by mouse.
 
 Your mouse cursor is followed by a transparent gray circle ("Phantom") **representing the vertical position** of the note. 
 
-##### Behavior of neighboring elements
+#### Behavior of neighboring elements
 
-By default placing a note/ rest left from an existing note/ rest will shorten it by the amount of the new element and if necessary completely deleted. This is indicated by the switch `Replace`. Using it changes it to `Insert`, which allows the notes to be inserted without effecting the duration of the following.
+By default placing a note/ rest left from an existing note/ rest will shorten it by the amount of the new element and if necessary completely deleted. This is indicated by the switch `Replace`. Clicking it changes it to `Insert`, which allows the notes to be inserted without effecting the duration of the following.
 
-##### Placing Notes/ Rests
+#### Placing Notes/ Rests
+
 <img src="https://user-images.githubusercontent.com/23347162/168269785-11210e08-6c3f-4c6c-8e30-4a1c57881d6b.png" hight="200rem" width="auto" />
 
 Clicking will result in positioning the note relative to its neighboring notes/ rests. For example: Clicking according to the picture above will place the note at the first position, since the measure is technically empty:
  
 <img src="https://user-images.githubusercontent.com/23347162/168270238-bbd2d91e-04b1-489c-81f4-a65dff377931.png" height="200rem" width="auto" />
 
-##### Writing a chord
+#### Writing a chord
+
 When the phantom note is close enough to the vertical position an existing note in the focused measure, it will snap to this position and change color (according to the voice in that staff). Clicking will result in a chord.
 
 <img src="https://user-images.githubusercontent.com/23347162/168289465-44f9a054-85db-4e92-a62b-ee31aecf93f9.png" height="200rem" width="auto"/>
 <img src="https://user-images.githubusercontent.com/23347162/168291193-4769be07-d4c4-4d63-b99e-1f59417a7ac9.png" height="200rem" width="auto" />
 
-Snapping can also occur with a rest. In this case the rest will be replaced with a note of equal length (here: quarter, despite having half note selected (red square left)), if the rest switch is not activated (red square right).
+Snapping can also occur with a rest. In this case the rest will be replaced with a note of equal length, if the rest switch is not activated (red square right). In the example below the click would change into a quarter note, despite having half note selected (red square left))
 
 <img src="https://user-images.githubusercontent.com/23347162/168290389-c3481f72-3bf8-47b1-94dc-214556eb81bd.png" height="200rem" width="auto" />
 
