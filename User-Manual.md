@@ -99,6 +99,7 @@ Selecting Elements by mouse
 | Harmony Annotation | | | X |
 
 `Strg + z`: undo last action
+
 `Strg + y: redo last action
 
 #### Behavior Basics
