@@ -78,6 +78,58 @@ This space is a list of [[annotations]].
 Clicking a list item will highlight the annotation in the score.  
 Double clicking list item make the item and the annotation modifiable.
 
+## Toolbar Groups
+
+### Duration Selection 
+![Bildschirmfoto 2022-05-16 um 09 47 28](https://user-images.githubusercontent.com/23347162/168544251-b0330898-2193-47db-9297-73754cc670c4.png)
+
+*Left box: base durations group, right box: punctuation group*
+
+Durations for notes and rests can be selected as depicted by the icons. Only one button of each group can be active. 
+
+Changing a duration can be done by:
+1. Select all relevant elements.
+2. Push duration button.
+
+* Shortening durations will result in a splitting in one element of the selected duration and the remainder as rests.
+* Prolonging durations will result in prolonging all elements without deleting following notes. Measures cannot be overfilled with this method
+
+### Modulators
+![Bildschirmfoto 2022-05-16 um 09 55 20](https://user-images.githubusercontent.com/23347162/168545498-2856f23a-a093-4565-b570-e9e07ccda364.png)
+
+1. Rest
+    * Following inputs will be inserted as rests of selected duration
+    * Selected notes will be changed to a rest of equal length
+2. Tie/ Slur (*missing icon*)
+   * Selected elements of different pitch will be slurred
+   * Two notes of equal pitch will be tied
+3. Beam
+    * If selected notes have **no** beams: all subsequent notes will be grouped under the beam
+        * If notes are not subsequent: beams will be applied on all subsequent note groups on which beams could apply (8th, 16th, ...)
+    * If selected notes have beams: beams will be broken up
+4. \- 8. Alterations 
+    * Clicking the button will apply the selected alteration to the note.
+    * Neutral signs should not be displayed if it fits the given key.
+
+### Replay
+![Bildschirmfoto 2022-05-16 um 10 10 20](https://user-images.githubusercontent.com/23347162/168548098-dfdf6fb0-7b84-4e0e-b7d5-41d20590888f.png)
+
+1. Play/Pause Button
+    * Click: Play score starting with marked element, else from beginning
+    * Click again: Pause music
+2. Rewind to beginning
+
+### Import/Export
+![Bildschirmfoto 2022-05-16 um 10 14 10](https://user-images.githubusercontent.com/23347162/168548814-b5d683b8-d31a-460b-8bda-7bc74c1e06bc.png)
+
+1. Import MEI/ MusicXML
+    * Currently supports uncompressed musicxml (*.musicxml) and mei files.
+2. Export MEI
+    * Export the MEI of the current score directly to your default download folder.
+    * Naming: *YYYYMMDD*\_*HHMMSS*\_vseScore\_*htmlContainerName*.mei
+        * Example: 20220416_101645_vseScore_vse-container1.mei
+
+
 ## Input Modes
 
 ![Bildschirmfoto 2022-05-13 um 12 16 57](https://user-images.githubusercontent.com/23347162/168263567-67bc1283-479a-4f0d-bf0b-b8e8cfb2bec2.png)
@@ -88,6 +140,7 @@ Starting VSE there is no way to input a note. For this you first have choose fro
 * Annotations
 
 Clicking this button again will deselect all modes.
+
 
 Each mode will open with a second toolbar which contains options for the respective type of interaction.
 
@@ -187,5 +240,95 @@ The chord switch allows for entering chords. When selecting a note or a chord th
 ![Bildschirmfoto 2022-05-13 um 17 45 06](https://user-images.githubusercontent.com/23347162/168319741-0dfd681d-bfa8-43ac-a206-c04732a6ba86.png)
 
 Notes will be placed in the selected register.
+
+
+### Annotations
+
+We define annotations as elements that contribute to the analysis of the score. These are usually displayed within the score and can be edited from this view, so that reference can be made clear. 
+
+Annotation can only be undone/ redone when in annotation mode. Shortcuts will have no impact on the score.
+
+Annotations can only be moved, when the sidebar is closed.
+
+These annotations can be made:
+* Custom Highlight Box
+* Plain text box
+* Linked text box
+* Harmony
+
+#### Custom Highlight Box
+
+This box is just for highlighting areas in the score. It can be changed in size and position and linked to a linked text box.
+
+* Create 
+    * Click and drag over score.
+* Modify
+    * Hover over the box and cursor will change depending on position (edges or middle).
+* Delete
+    * Select: Backspace
+
+#### Text box
+
+![Bildschirmfoto 2022-05-16 um 11 50 25](https://user-images.githubusercontent.com/23347162/168566609-f065e151-087a-4454-a95b-0b9f72bb963d.png)
+
+This text will be static and wont move with any changes. 
+
+* Create
+    * Double clicking in the score will create a white text box with a black border. 
+* Modify
+    * Click: blue dotted outline. Box can be moved and scaled.
+    
+    ![Bildschirmfoto 2022-05-16 um 11 58 53](https://user-images.githubusercontent.com/23347162/168568275-a166a4e3-1071-4ac4-870d-a286407b9d81.png)
+
+    * Double click: blue solid outline. Text can be modified.
+
+    ![Bildschirmfoto 2022-05-16 um 11 58 11](https://user-images.githubusercontent.com/23347162/168568414-f3882c5b-fc54-4ebc-a78f-bab37a90effb.png)
+
+    * Text can be modified from sidebar.
+* Delete
+    * Select: Backspace
+
+
+#### Linked Text Box
+
+![Bildschirmfoto 2022-05-16 um 12 00 32](https://user-images.githubusercontent.com/23347162/168568610-17c35774-d4da-49be-97d7-abd19f877648.png)
+
+This text box will make a link (dotted blue line) to the closest note/ rest 
+
+* Create
+    * Double clicking in the score will create a yellow "post-it-like" box with a link (dotted blue line)
+* Modify
+    * Click on box : blue dotted outline. Box can be moved and scaled.
+    * Double click on box: blue solid outline. Text can be modified.
+    * Text can be modified from sidebar.
+    * When selected: target anchor of the link can be dragged to
+        * Staves
+        * Measures
+        * Notes/ Rests/ Chords
+        * Highlight Boxes
+
+*Dragging will always create gray selection box over the targeted element (except highlight box)*
+
+* Delete
+    * Select: Backspace
+
+#### Harmony 
+![Bildschirmfoto 2022-05-16 um 12 24 46](https://user-images.githubusercontent.com/23347162/168572946-ba81ac88-9021-4cdd-9fb3-5819da4e5edc.png)
+
+When selecting this option, notes will be highlighted red by hovering over the score. The highlighted note will be the target for the harmony. 
+
+* Create:
+    * Click when element is highlighted. A text box will appear under the cursor.
+
+    <img src="https://user-images.githubusercontent.com/23347162/168573699-f55b0c2d-8ae9-4b60-b2d1-ff39e785f188.png" height="200rem" width="auto" />
+
+* Modify
+    * Double click on harmony (in any mode): Text can be changed in opening text box. Confirm with `Enter` otherwise text box will close without change.
+     <img src="https://user-images.githubusercontent.com/23347162/168574091-cc363b86-8d1e-4915-a146-8bcc10ec3d17.png" height="200rem" width="auto" />
+
+* Delete:
+    * Double click on harmony (in any mode): Delete text from text box. Confirm with `Enter` otherwise text box will close.
+    * Delete the reference note (same vertical position as harmony) 
+
 
 
