@@ -297,10 +297,18 @@ This text box will make a link (dotted blue line) to the closest note/ rest
 
 * Create
     * Double clicking in the score will create a yellow "post-it-like" box with a link (dotted blue line)
+
+    <img src="https://user-images.githubusercontent.com/23347162/168589938-cd445a4c-7ae0-4f43-a314-9e7eec1bfe4b.png" height="200rem" width="auto" />
 * Modify
     * Click on box : blue dotted outline. Box can be moved and scaled.
+
+    <img src="https://user-images.githubusercontent.com/23347162/168590094-2cac6b0a-efd7-45e7-ab80-9c34fe938ac0.png" height="200rem" width="auto" />
+
     * Double click on box: blue solid outline. Text can be modified.
-    * Text can be modified from sidebar.
+    
+    <img src="https://user-images.githubusercontent.com/23347162/168590166-10fe1acb-4c43-4f12-9989-75fa53456f5d.png" height="200rem" width="auto" />
+
+    * Text can also be modified from the sidebar.
     * When selected: target anchor of the link can be dragged to
         * Staves
         * Measures
@@ -308,6 +316,8 @@ This text box will make a link (dotted blue line) to the closest note/ rest
         * Highlight Boxes
 
 *Dragging will always create gray selection box over the targeted element (except highlight box)*
+
+<img src="https://user-images.githubusercontent.com/23347162/168590275-74a7fb26-0a55-4023-bc98-0a7969e5637f.png" heigth="200rem" width="auto" />
 
 * Delete
     * Select: Backspace
