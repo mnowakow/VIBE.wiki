@@ -104,9 +104,11 @@ Changing a duration can be done by:
    * Selected elements of different pitch will be slurred
    * Two notes of equal pitch will be tied
 3. Beam
-    * If selected notes have **no** beams: all subsequent notes will be grouped under the beam
-        * If notes are not subsequent: beams will be applied on all subsequent note groups on which beams could apply (8th, 16th, ...)
-    * If selected notes have beams: beams will be broken up
+    * Beams can be only applied, if all selected elements can have beams (8th, 16th, ...)
+    * If **all** selected notes have **no** beam: all notes will be grouped under the beam     
+    * If **all** selected notes have beam: beam will be broken up
+    * If **at least one note** has no beam: beam will be broken up
+    * If a group within one beam is selected: beam will be interrupted on left- and rightmost edge of the group
 4. \- 8. Alterations 
     * Clicking the button will apply the selected alteration to the note.
     * Neutral signs should not be displayed if it fits the given key.
