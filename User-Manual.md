@@ -121,6 +121,11 @@ Changing a duration can be done by:
     * Click again: Pause music
 2. Rewind to beginning
 
+Keyboard Shortcuts:
+* Play: `Shift + Space`
+* Pause: `Shift + Space` (while playing)
+* Rewind: `Esc`
+
 ### Import/Export
 ![Bildschirmfoto 2022-05-16 um 10 14 10](https://user-images.githubusercontent.com/23347162/168548814-b5d683b8-d31a-460b-8bda-7bc74c1e06bc.png)
 
