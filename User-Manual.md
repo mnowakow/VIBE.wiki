@@ -158,6 +158,7 @@ These Interactions will work in any mode, also when no mode is selected.
 | Clef | X | | |
 | Time Signature | X | | |
 | Key Signature | X | | |
+| Accidentals | X | | |
 | Harmony Annotation | | | X |
 
 
