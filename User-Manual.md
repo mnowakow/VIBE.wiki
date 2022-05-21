@@ -190,6 +190,7 @@ In key mode pasted elements will be added after the cursor.
 * Notes and rests can be deleted (except measure rests)
     * Deleted notes turn into rests of equal length. 
     * Deleted rests are not replaced.
+* Accidentals can be selected and deleted separately.
 * By default placing a note/ rest left from an existing note/ rest will shorten it by the amount of the new element and if necessary completely deleted. This is indicated by the switch `Replace` in mode dependent toolbars. Clicking it changes it to `Insert`, which allows the notes to be inserted without effecting the duration of the following.
 
  
