@@ -150,7 +150,7 @@ Each mode will open with a second toolbar which contains options for the respect
 
 These Interactions will work in any mode, also when no mode is selected.
 
-Selecting Elements by mouse
+#### Selecting Elements by mouse
 |     | Click | Dragwindow | Double click |
 | --- | :---: | :---: | :---: |
 | Note | X | X | |
@@ -161,12 +161,22 @@ Selecting Elements by mouse
 | Harmony Annotation | | | X |
 
 
+#### Undo/Redo
+Annotations can only be undone/ redone in annotation mode. 
 
-`Strg + z`: undo last action
+`Ctrl + z`: undo last action
 
-`Strg + y`: redo last action
+`Ctrl + y`: redo last action
 
 `Esc`: Unselect all
+
+#### Copy/ Paste
+Sequences of notes/ rests can copied and pasted (`Ctrl + c` `Ctrl + v`). Pasting does not violate insertionbehavior.
+
+In click mode a reference element has to be selected. Pasting will always overwrite the selected element.
+
+In key mode pasted elements will be added after the cursor.
+
 
 ### Behavior Basics
 
