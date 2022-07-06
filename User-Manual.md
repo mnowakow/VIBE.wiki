@@ -218,6 +218,8 @@ Clicking will result in positioning the note relative to its neighboring notes/ 
 ![Bildschirmfoto 2022-05-13 um 17 20 01](https://user-images.githubusercontent.com/23347162/168315196-de38cf4c-4582-4630-9ee9-a6aff5ab780f.png)
 bbd2d91e-04b1-489c-81f4-a65dff377931.png" height="200rem" width="auto" />
 
+**since Verion 1.2.11: **When inputting notes, the rest of the bar will be filled with rests
+
 #### Writing a chord
 
 When the phantom note is close enough to the vertical position an existing note in the focused measure, it will snap to this position and change color (according to the voice in that staff). Clicking will result in a chord.
@@ -225,11 +227,7 @@ When the phantom note is close enough to the vertical position an existing note 
 <img src="https://user-images.githubusercontent.com/23347162/168289465-44f9a054-85db-4e92-a62b-ee31aecf93f9.png" height="200rem" width="auto"/>
 <img src="https://user-images.githubusercontent.com/23347162/168291193-4769be07-d4c4-4d63-b99e-1f59417a7ac9.png" height="200rem" width="auto" />
 
-Snapping can also occur with a rest. In this case the rest will be replaced with a note of equal length, if the rest switch is not activated (red square right). In the example below the click would change into a quarter note, despite having half note selected (red square left))
-
-<img src="https://user-images.githubusercontent.com/23347162/168290389-c3481f72-3bf8-47b1-94dc-214556eb81bd.png" height="200rem" width="auto" />
-
-
+Snapping can also occur with rests.
 
 
 ### Keyboard Input
