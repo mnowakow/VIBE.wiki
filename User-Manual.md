@@ -218,7 +218,7 @@ Clicking will result in positioning the note relative to its neighboring notes/ 
 ![Bildschirmfoto 2022-05-13 um 17 20 01](https://user-images.githubusercontent.com/23347162/168315196-de38cf4c-4582-4630-9ee9-a6aff5ab780f.png)
 bbd2d91e-04b1-489c-81f4-a65dff377931.png" height="200rem" width="auto" />
 
-**since Verion 1.2.11: **When inputting notes, the rest of the bar will be filled with rests
+**since Verion 1.2.11: ** When inputting notes, the rest of the bar will be filled with rests
 
 #### Writing a chord
 
