@@ -1,5 +1,4 @@
 # Welcome to the VerovioScoreEditor wiki!
-******We are still under construction******
 
 Here you will find every detail for interacting with the score editor: import scores, manipulate scores, replay etc.
 
