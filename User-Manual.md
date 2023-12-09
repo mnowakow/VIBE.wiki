@@ -152,8 +152,16 @@ Keyboard Shortcuts:
 
 ### Zoom
 ![image](https://github.com/mnowakow/VIBE/assets/23347162/08e38c85-5135-4c80-82ba-6b367116ceba)
+
 1. Zoom Out (by 10%)
 2. Zoom In (by 10%)
+
+### Color
+![image](https://github.com/mnowakow/VIBE/assets/23347162/a08d6fb0-efed-43f5-87de-7dd6d8271dd1)
+
+Change the color of a selected item in the score. This can be applied to all selectable elements and annotations. 
+1. Select an element.
+2. Open the color widget and double click the color.
 
 
 ### Import/Export
